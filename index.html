@@ -1,0 +1,166 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deepak Kumar A — Student Portfolio</title>
+  <meta name="description" content="Student portfolio of Deepak Kumar A" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --bg1:#7F7FD5; --bg2:#86A8E7; --bg3:#91EAE4;
+      --card:#ffffff; --text:#0f172a; --muted:#475569; --accent:#2563eb;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:"Inter",system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;
+      color:var(--text);
+      background: linear-gradient(135deg,var(--bg1),var(--bg2),var(--bg3));
+      background-attachment: fixed;
+    }
+    header{
+      position:sticky; top:0; z-index:50; backdrop-filter:saturate(180%) blur(8px);
+      background:rgba(255,255,255,.35); border-bottom:1px solid rgba(255,255,255,.4);
+    }
+    .nav{max-width:1100px; margin:auto; display:flex; align-items:center; justify-content:space-between; padding:12px 20px}
+    .brand{font-weight:800; letter-spacing:.3px}
+    .nav a{color:#0f172a; text-decoration:none; font-weight:600; margin-left:18px}
+    .nav a:hover{opacity:.8}.wrap{max-width:1100px; margin:32px auto; padding:0 20px}
+.card{background:var(--card); border-radius:20px; box-shadow:0 10px 30px rgba(2,6,23,.18); overflow:hidden}
+.hero{display:grid; grid-template-columns:160px 1fr; gap:20px; align-items:center; padding:26px}
+.pfp{width:160px; height:160px; border-radius:20px; object-fit:cover; border:6px solid #fff; box-shadow:0 6px 16px rgba(2,6,23,.2)}
+h1{font-size:32px; margin:0 0 6px}
+.muted{color:var(--muted)}
+.tags{display:flex; flex-wrap:wrap; gap:10px; margin-top:10px}
+.tag{background:#eef2ff; color:#3730a3; padding:6px 10px; border-radius:999px; font-size:12px; font-weight:700}
+.cta{display:flex; gap:12px; margin-top:14px}
+.btn{appearance:none; border:none; cursor:pointer; padding:10px 14px; border-radius:12px; font-weight:700}
+.btn.primary{background:var(--accent); color:#fff}
+.btn.ghost{background:#f1f5f9; color:#0f172a}
+
+.grid{display:grid; grid-template-columns:repeat(12,1fr); gap:20px; padding:26px}
+.section{grid-column:span 12; background:#fff; border:1px solid #e2e8f0; border-radius:18px; padding:20px}
+@media (min-width:900px){
+  .section.span-7{grid-column:span 7}
+  .section.span-5{grid-column:span 5}
+}
+h2{font-size:22px; margin:0 0 12px}
+.list{display:grid; gap:12px}
+.item{padding:12px; border:1px solid #e5e7eb; border-radius:14px}
+.item h3{margin:0 0 6px; font-size:18px}
+.sub{font-size:14px; color:var(--muted)}
+footer{color:#0f172a; opacity:.9; text-align:center; padding:24px 0}
+
+/* subtle animations */
+.fade{opacity:0; transform:translateY(6px); animation:fadeIn .6s ease forwards}
+.fade.d2{animation-delay:.1s} .fade.d3{animation-delay:.2s} .fade.d4{animation-delay:.3s}
+@keyframes fadeIn{to{opacity:1; transform:none}}
+
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="brand">Deepak Kumar A — Portfolio</div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>  <main class="wrap">
+    <!-- Top Card -->
+    <section class="card fade">
+      <div class="hero">
+        <!-- Replace the src with your actual image path or URL -->
+        <img class="pfp" src="https://uploads.onecompiler.io/43v5jbh5t/43vpeu7gb/1000043674.jpg" alt="Profile photo of Deepak Kumar A" />
+        <div>
+          <h1>Deepak Kumar A</h1>
+          <p class="muted">Aspiring student • Open to internships & projects</p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">C / Python</span>
+          </div>
+          <div class="cta">
+            <a class="btn primary" href="#contact">Get in touch</a>
+            <a class="btn ghost" href="#projects">View projects</a>
+          </div>
+        </div>
+      </div><div class="grid">
+    <section id="about" class="section span-7 fade d2">
+      <h2>About</h2>
+      <p>Hi! I'm <strong>Deepak Kumar A</strong>, a motivated student who enjoys building clean, responsive web pages and learning new technologies. I'm currently looking for opportunities to collaborate on mini‑projects, internships, and hackathons.</p>
+    </section>
+
+    <section id="skills" class="section span-5 fade d2">
+      <h2>Key Skills</h2>
+      <ul class="list" style="list-style:none; padding-left:0">
+        <li class="item"><h3>Frontend Basics</h3><div class="sub">HTML5, CSS3, Flexbox/Grid</div></li>
+        <li class="item"><h3>Programming</h3><div class="sub">C, Python, JavaScript</div></li>
+        <li class="item"><h3>Tools</h3><div class="sub">Git & GitHub, VS Code, Figma (basics)</div></li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section span-7 fade d3">
+      <h2>Projects</h2>
+      <div class="list">
+        <article class="item">
+          <h3>Responsive Portfolio Website</h3>
+          <p class="sub">A clean, single‑page portfolio layout built with semantic HTML and modern CSS. Focused on accessibility, responsiveness, and readability.</p>
+          <p><a href="#" target="_blank" rel="noopener">Live demo</a> · <a href="#" target="_blank" rel="noopener">Source code</a></p>
+        </article>
+        <article class="item">
+          <h3>Mini JS Utilities</h3>
+          <p class="sub">A small collection of beginner‑friendly JavaScript snippets (e.g., character counter, theme toggler).</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section span-5 fade d3">
+      <h2>Education</h2>
+      <div class="list">
+        <div class="item">
+          <h3>B.Sc. Computer Science</h3>
+          <div class="sub">Your College Name • 2024–2027</div>
+        </div>
+        <div class="item">
+          <h3>12th Standard</h3>
+          <div class="sub">School Name • Year</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section span-12 fade d4">
+      <h2>Contact</h2>
+      <div class="list">
+        <div class="item">
+          <h3>📞 Mobile</h3>
+          <div class="sub"><a href="tel:6384077993">6384077993</a></div>
+        </div>
+        <div class="item">
+          <h3>✉️ Email</h3>
+          <div class="sub"><a href="mailto:06424u18005@gmail.com">06424u18005@gmail.com</a></div>
+        </div>
+        <div class="item">
+          <h3>📍 Location</h3>
+          <div class="sub">Your City, India</div>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+
+<footer>
+  © <span id="y"></span> Deepak Kumar A — Built with ❤️ and pure HTML/CSS
+</footer>
+
+  </main>  <script>
+    // Auto-update year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script></body>
+</html>
